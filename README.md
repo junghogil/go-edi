@@ -4,3 +4,4 @@ Go package for genertating, parsing, validating x12 and EDIFACT and converting t
 #TODO :
 - ADD EDI x12 & EDIFACT message validation logic
 - Add other edi standards such as TRADACOMS, HL7, and XML-based standards ?
+2
